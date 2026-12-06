@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive CV &amp; Contact — Anas Hossain Jaber</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=7" />
+</head>
+<body data-page="cv">
+  <header id="siteHeader"></header>
+
+  <main class="container">
+    <div class="page-header no-print">
+      <div>
+        <div class="page-eyebrow">04 · Curriculum Vitae &amp; Contact</div>
+        <h1 class="page-title">Interactive Dossier &amp; Printable CV</h1>
+        <p class="page-desc">
+          Clean two-column A4-ready CV view combining BUET EEE coursework, C/C++ LeetCode milestones, Proteus labs, admission merits, and STEM mentorship.
+        </p>
+      </div>
+      <div class="hero-actions">
+        <button id="cvPrintBtn" type="button" class="action-chip highlight">Print / Save as PDF</button>
+        <button id="cvCopyEmailBtn" type="button" class="action-chip">Copy Email</button>
+      </div>
+    </div>
+
+    <!-- Clean Printable A4 CV Sheet -->
+    <section id="cvSheet" class="card cv-sheet" aria-label="Curriculum Vitae"></section>
+
+    <!-- About & Direct Contact -->
+    <section class="section no-print">
+      <div class="section-head">
+        <h2 class="section-title">About &amp; Direct Contact</h2>
+        <span class="section-sub">Savar → BUET Campus</span>
+      </div>
+      <div class="card">
+        <div class="about-grid">
+          <div class="campus-thumb">
+            <img src="./assets/campus-buet.jpg" alt="Anas Hossain Jaber at BUET emblem wall" />
+          </div>
+          <div>
+            <p class="project-summary">
+              I commute daily from <strong>Savar</strong> to <strong>BUET</strong> for my first-year EEE classes, balancing C/C++ programming, beginner microcontroller simulations, and nearly a year of STEM tutoring. Over the next 6–12 months, I am expanding into <strong>Python</strong> and <strong>MATLAB</strong> for engineering computation.
+            </p>
+            <div class="contact-grid" id="contactGrid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="siteFooter"></footer>
+  <div id="cmdModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Command Palette"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script defer src="./data.js?v=5"></script>
+  <script defer src="./app.js?v=5"></script>
+</body>
+</html>

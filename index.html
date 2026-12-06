@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anas Hossain Jaber — BUET EEE '25 | Portfolio &amp; Interactive CV</title>
+  <meta name="description" content="Electrical &amp; Electronic Engineering undergraduate at BUET (L1T1). C/C++ problem solver (122+ LeetCode), beginner Arduino &amp; Proteus builder, and STEM academic mentor." />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Anas Hossain Jaber — BUET EEE '25 | Interactive Portfolio &amp; CV" />
+  <meta property="og:description" content="BUET EEE Undergraduate · C/C++ &amp; Embedded Systems Learner · 122+ LeetCode Solved · Top 8 University Admission Merits · STEM Mentor." />
+  <meta property="og:url" content="https://ah-jaber.github.io/" />
+  <meta property="og:image" content="https://ah-jaber.github.io/assets/og-preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=7" />
+</head>
+<body data-page="home">
+  <header id="siteHeader"></header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="card hero-split" aria-label="Introduction">
+      <div>
+        <div class="eyebrow-row">
+          <span class="badge accent" id="heroBadge">BUET EEE '25 · L1T1</span>
+          <span class="badge olive" id="heroLocation">Savar, Dhaka</span>
+          <span class="badge">Joined June/July 2026</span>
+        </div>
+        <h1 id="heroName">Anas Hossain Jaber</h1>
+        <p class="headline" id="heroHeadline"></p>
+        <p class="hero-bio" id="heroBio"></p>
+        <div class="hero-actions" id="heroActions"></div>
+      </div>
+
+      <div class="avatar-frame">
+        <img src="./assets/avatar-pro.jpg" alt="Anas Hossain Jaber studio portrait" />
+        <span class="status-pill"><span class="status-dot"></span>BUET EEE · L1T1</span>
+      </div>
+    </section>
+
+    <!-- Three Spacious Focus Pillars -->
+    <section class="section">
+      <div class="section-head">
+        <h2 class="section-title">Portfolio Areas</h2>
+        <span class="section-sub">Organized across dedicated pages for clarity</span>
+      </div>
+      <div id="homePillars" class="grid-3"></div>
+    </section>
+
+    <!-- Current Foundations & 6-12 Month Roadmap -->
+    <section class="section">
+      <div class="section-head">
+        <h2 class="section-title">Foundations &amp; Learning Roadmap</h2>
+        <span class="section-sub">What I work with today vs. next 6–12 months</span>
+      </div>
+      <div id="homeSkills" class="grid-2"></div>
+    </section>
+  </main>
+
+  <footer id="siteFooter"></footer>
+  <div id="cmdModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Command Palette"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script defer src="./data.js?v=5"></script>
+  <script defer src="./app.js?v=5"></script>
+</body>
+</html>

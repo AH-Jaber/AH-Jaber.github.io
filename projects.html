@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects &amp; DSA — Anas Hossain Jaber</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=7" />
+</head>
+<body data-page="projects">
+  <header id="siteHeader"></header>
+
+  <main class="container">
+    <div class="page-header">
+      <div>
+        <div class="page-eyebrow">01 · Engineering &amp; Problem Solving</div>
+        <h1 class="page-title">Projects, LeetCode &amp; Proteus Labs</h1>
+        <p class="page-desc">
+          A focused look at my C/C++ algorithmic practice (CSE 109/110 &amp; LeetCode) alongside beginner Arduino and Proteus ISIS hardware simulations.
+        </p>
+      </div>
+      <div class="hero-actions">
+        <a class="action-chip highlight" href="https://github.com/AH-Jaber/LeetCode" target="_blank" rel="noopener noreferrer">GitHub LeetCode Repo ↗</a>
+        <a class="action-chip" href="https://leetcode.com/u/Jaber346/" target="_blank" rel="noopener noreferrer">LeetCode Profile ↗</a>
+      </div>
+    </div>
+
+    <!-- DSA & GitHub Telemetry -->
+    <section id="dsa" class="section">
+      <div class="section-head">
+        <h2 class="section-title">DSA &amp; Consistency Telemetry</h2>
+        <span class="section-sub">Verified stats from LeetCode (@Jaber346) &amp; GitHub</span>
+      </div>
+      <div id="telemetryGrid" class="telemetry-grid"></div>
+    </section>
+
+    <!-- Flagship Repo -->
+    <section class="section">
+      <div class="section-head">
+        <h2 class="section-title">Flagship Repository</h2>
+        <span class="section-sub">Active public C / C++ code archive</span>
+      </div>
+      <div id="featuredRepoContainer"></div>
+    </section>
+
+    <!-- Proteus & Embedded Labs -->
+    <section class="section">
+      <div class="section-head">
+        <h2 class="section-title">Beginner Proteus ISIS &amp; Arduino Labs</h2>
+        <div class="filter-row" id="projectFilters">
+          <button class="filter-btn active" data-filter="all">All Labs (5)</button>
+          <button class="filter-btn" data-filter="sensor">Sensors &amp; I/O (3)</button>
+          <button class="filter-btn" data-filter="display">Display &amp; Analog (2)</button>
+        </div>
+      </div>
+      <div id="proteusGrid" class="grid-2"></div>
+    </section>
+  </main>
+
+  <footer id="siteFooter"></footer>
+  <div id="cmdModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Command Palette"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script defer src="./data.js?v=5"></script>
+  <script defer src="./app.js?v=5"></script>
+</body>
+</html>
