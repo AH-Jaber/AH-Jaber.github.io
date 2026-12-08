@@ -57,7 +57,7 @@ window.PORTFOLIO_DATA.SKILLS = {
     {
       name: "Arduino",
       level: "Beginner",
-      context: "GPIO control, sensor interfacing & analog signal basics",
+      context: "Arduino Uno I2C 128×64 OLED interfacing, PROGMEM flash optimization & GPIO basics",
       tone: "lime"
     }
   ],
@@ -94,6 +94,22 @@ window.PORTFOLIO_DATA.PROJECTS = [
     url: "https://github.com/AH-Jaber/LeetCode",
     secondaryUrl: "https://leetcode.com/u/Jaber346/",
     secondaryLabel: "LeetCode Profile"
+  },
+  {
+    id: "oled-lyric-visualizer",
+    category: "hardware-real",
+    featured: true,
+    title: "Arduino Uno OLED Lyric & FX Visualizer",
+    tag: "Arduino Uno · I2C OLED",
+    status: "Hardware Build",
+    summary:
+      "Built a millisecond-timed visual lyric and animation engine on an Arduino Uno driving a 128×64 I2C SSD1306 OLED at 400 kHz, paired with CapCut audio sync in the demo video.",
+    highlights: [
+      "Stored 33 timed scenes, lyric strings, and 16×16 pixel-art bitmaps (bats & moon) in Flash via PROGMEM to fit inside 2 KB SRAM",
+      "Engineered 7 visual FX modes: typewriter reveal, beat shake, hardware invert flash, glitch bars, and flapping sprite animations",
+      "Rendered a live 16-bar procedural bottom equalizer synced to millis() timing (audio mixed in post with CapCut)"
+    ],
+    stack: ["Arduino Uno", "C++", "SSD1306 OLED", "Adafruit_GFX", "PROGMEM"]
   },
   {
     id: "pir-motion",

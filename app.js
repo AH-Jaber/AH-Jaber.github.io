@@ -214,10 +214,10 @@ function renderHome() {
   const pillars = [
     {
       stat: "122 Solved",
-      badge: "C / C++ · DSA",
+      badge: "C / C++ · Arduino Uno",
       tone: "accent",
-      title: "Code & Proteus Labs",
-      desc: "CSE 109/110 C & C++ foundations, 122 LeetCode problems archived on GitHub, plus 5 beginner Proteus ISIS simulations.",
+      title: "Code & Hardware Labs",
+      desc: "CSE 109/110 C & C++ foundations, 122 LeetCode solutions on GitHub, an Arduino Uno OLED visualizer, and 5 Proteus simulations.",
       href: "./projects.html",
       linkText: "View Projects & Telemetry →"
     },
@@ -371,34 +371,50 @@ function renderProjectsPage() {
     </div>
   `;
 
-  const featured = PROJECTS.find((p) => p.featured);
-  if (featured) {
-    $("#featuredRepoContainer").innerHTML = `
+  const featuredList = PROJECTS.filter((p) => p.featured);
+  if (featuredList.length) {
+    $("#featuredRepoContainer").innerHTML = featuredList
+      .map((item) => {
+        const linksHtml = [];
+        if (item.url) {
+          linksHtml.push(
+            `<a class="text-link" href="${item.url}" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>`
+          );
+        }
+        if (item.secondaryUrl) {
+          linksHtml.push(
+            `<a class="text-link" href="${item.secondaryUrl}" target="_blank" rel="noopener noreferrer">${item.secondaryLabel} ↗</a>`
+          );
+        }
+        const footerRight = linksHtml.length
+          ? `<div style="display:flex;gap:14px;flex-wrap:wrap;">${linksHtml.join("")}</div>`
+          : `<span style="font-size:0.75rem;color:var(--text-dim);">Arduino Uno · 400 kHz I2C</span>`;
+
+        return `
       <article class="card interactive project-card" style="border-color:rgba(139,92,246,0.34);">
         <div>
           <div class="project-top">
             <div>
-              <span class="badge violet" style="margin-bottom:10px;">${featured.tag}</span>
-              <h3 class="project-title">${featured.title}</h3>
+              <span class="badge violet" style="margin-bottom:10px;">${item.tag}</span>
+              <h3 class="project-title">${item.title}</h3>
             </div>
-            <span class="badge accent">${featured.status}</span>
+            <span class="badge accent">${item.status}</span>
           </div>
-          <p class="project-summary" style="margin-top:10px;">${featured.summary}</p>
+          <p class="project-summary" style="margin-top:10px;">${item.summary}</p>
           <ul class="project-bullets" style="margin-top:10px;">
-            ${featured.highlights.map((h) => `<li>${h}</li>`).join("")}
+            ${item.highlights.map((h) => `<li>${h}</li>`).join("")}
           </ul>
         </div>
         <div class="project-footer">
           <div class="stack-list">
-            ${featured.stack.map((t) => `<span class="stack-tag">${t}</span>`).join("")}
+            ${item.stack.map((t) => `<span class="stack-tag">${t}</span>`).join("")}
           </div>
-          <div style="display:flex;gap:14px;flex-wrap:wrap;">
-            <a class="text-link" href="${featured.url}" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
-            <a class="text-link" href="${featured.secondaryUrl}" target="_blank" rel="noopener noreferrer">${featured.secondaryLabel} ↗</a>
-          </div>
+          ${footerRight}
         </div>
       </article>
     `;
+      })
+      .join("");
   }
 
   const hardware = PROJECTS.filter((p) => p.category === "hardware");
@@ -581,6 +597,12 @@ function renderCvPage() {
             <strong style="font-size:0.88rem;">LeetCode Submissions Archive (github.com/AH-Jaber/LeetCode)</strong>
             <div style="font-size:0.8rem;color:var(--text-muted);margin-top:2px;">
               122 problems solved (94 Easy, 25 Medium, 3 Hard) · 222 yearly submissions · 50 Days Badge 2026 · Primary languages: C (118), C++ (5).
+            </div>
+          </div>
+          <div style="margin-bottom:12px;">
+            <strong style="font-size:0.88rem;">Arduino Uno OLED Lyric &amp; FX Visualizer (Hardware Build)</strong>
+            <div style="font-size:0.8rem;color:var(--text-muted);margin-top:2px;">
+              128×64 I2C SSD1306 OLED (400 kHz) running 33 PROGMEM-stored scenes, 16×16 bat/moon sprites, 7 visual FX modes, and a 16-bar equalizer (audio synced via CapCut).
             </div>
           </div>
           <div>
