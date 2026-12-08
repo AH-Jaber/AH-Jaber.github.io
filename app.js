@@ -60,9 +60,8 @@ function renderChrome(pageId) {
 
     header.innerHTML = `
       <div class="wrap mast-inner">
-        <a href="./index.html" class="brand">
+        <a href="./index.html" class="brand" aria-label="${PROFILE.name} — Home">
           <span class="monogram">ahj<span class="dot-acc">.</span></span>
-          <span class="brand-name">${PROFILE.shortName}</span>
         </a>
 
         <div class="mast-right">

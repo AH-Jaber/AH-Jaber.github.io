@@ -156,11 +156,12 @@ button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 30px;
-  height: 30px;
+  height: 32px;
+  padding: 0 11px;
   border-radius: 8px;
-  font-size: 0.78rem;
+  font-size: 0.85rem;
   font-weight: 700;
+  letter-spacing: -0.02em;
   background: var(--surface);
   border: 1px solid var(--line-strong);
   color: var(--text);
@@ -1174,6 +1175,34 @@ main.wrap {
   display: block;
 }
 
+/* Academic Mural Showcase */
+.mural-feature {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.mural-frame {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--surface-soft);
+}
+
+.mural-frame img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.mural-caption {
+  padding: 10px 14px;
+  font-size: 0.78rem;
+  color: var(--text-dim);
+  border-top: 1px solid var(--line);
+}
+
 /* Full-Bleed Contact Footer (Inspired by editorial dark footer) */
 .site-footer {
   background: var(--footer-bg);
@@ -1361,6 +1390,7 @@ main.wrap {
   .work-grid,
   .journey-block,
   .teaching-split,
+  .mural-feature,
   .telemetry-grid,
   .mentor-layout,
   .cv-columns,
