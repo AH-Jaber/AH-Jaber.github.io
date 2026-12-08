@@ -3,49 +3,51 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Interactive CV &amp; Contact — Anas Hossain Jaber</title>
+  <title>Interactive CV &amp; About — Anas Hossain Jaber</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=7" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=9" />
 </head>
 <body data-page="cv">
   <header id="siteHeader"></header>
 
-  <main class="container">
-    <div class="page-header no-print">
+  <main class="wrap">
+    <div class="page-header no-print rise">
       <div>
-        <div class="page-eyebrow">04 · Curriculum Vitae &amp; Contact</div>
-        <h1 class="page-title">Interactive Dossier &amp; Printable CV</h1>
+        <div class="eyebrow">04 · Curriculum Vitae</div>
+        <h1 class="page-title">Interactive Dossier &amp; Printable CV.</h1>
         <p class="page-desc">
-          Clean two-column A4-ready CV view combining BUET EEE coursework, C/C++ LeetCode milestones, Proteus labs, admission merits, and STEM mentorship.
+          Two-column A4-ready CV combining BUET EEE coursework, C/C++ LeetCode milestones, Arduino Uno OLED &amp; Proteus builds, admission merits, and STEM mentorship.
         </p>
       </div>
-      <div class="hero-actions">
-        <button id="cvPrintBtn" type="button" class="action-chip highlight">Print / Save as PDF</button>
-        <button id="cvCopyEmailBtn" type="button" class="action-chip">Copy Email</button>
+      <div class="hero-cta-row">
+        <button id="cvPrintBtn" type="button" class="cta-pill">Print or save PDF</button>
+        <button id="cvCopyEmailBtn" type="button" class="inline-link" style="background:none;border:none;padding:0;">Copy email</button>
       </div>
     </div>
 
-    <!-- Clean Printable A4 CV Sheet -->
-    <section id="cvSheet" class="card cv-sheet" aria-label="Curriculum Vitae"></section>
+    <section id="cvSheet" class="card cv-sheet rise" style="animation-delay:60ms;" aria-label="Curriculum Vitae"></section>
 
-    <!-- About & Direct Contact -->
-    <section class="section no-print">
+    <section class="section section-divider no-print rise" style="animation-delay:110ms;">
       <div class="section-head">
-        <h2 class="section-title">About &amp; Direct Contact</h2>
-        <span class="section-sub">Savar → BUET Campus</span>
+        <h2 class="section-h2">Beyond the desk</h2>
+        <span class="eyebrow">Savar → BUET Campus</span>
       </div>
       <div class="card">
         <div class="about-grid">
           <div class="campus-thumb">
-            <img src="./assets/campus-buet.jpg" alt="Anas Hossain Jaber at BUET emblem wall" />
+            <img src="./assets/campus-buet.jpg" alt="Anas Hossain Jaber in BUET Physics courtyard" />
           </div>
           <div>
-            <p class="project-summary">
-              I commute daily from <strong>Savar</strong> to <strong>BUET</strong> for my first-year EEE classes, balancing C/C++ programming, beginner microcontroller simulations, and nearly a year of STEM tutoring. Over the next 6–12 months, I am expanding into <strong>Python</strong> and <strong>MATLAB</strong> for engineering computation.
+            <p class="work-desc" style="font-size:0.95rem;">
+              I commute daily from <strong>Savar</strong> to <strong>BUET</strong> for my first-year EEE classes, balancing C/C++ programming, hands-on Arduino OLED &amp; microcontroller builds, and nearly a year of STEM tutoring. Over the next 6–12 months, I am expanding into <strong>Python</strong> and <strong>MATLAB</strong> for engineering computation.
             </p>
-            <div class="contact-grid" id="contactGrid"></div>
+            <div class="stack-list" style="margin-top:16px;">
+              <span class="badge accent">BUET EEE '25 · L1T1</span>
+              <span class="badge olive">C / C++ · Arduino Uno</span>
+              <span class="badge lime">Python &amp; MATLAB Next</span>
+            </div>
           </div>
         </div>
       </div>
@@ -56,7 +58,7 @@
   <div id="cmdModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Command Palette"></div>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script defer src="./data.js?v=8"></script>
-  <script defer src="./app.js?v=8"></script>
+  <script defer src="./data.js?v=9"></script>
+  <script defer src="./app.js?v=9"></script>
 </body>
 </html>

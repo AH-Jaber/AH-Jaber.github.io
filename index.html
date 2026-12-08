@@ -4,68 +4,101 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Anas Hossain Jaber — BUET EEE '25 | Portfolio &amp; Interactive CV</title>
-  <meta name="description" content="Electrical &amp; Electronic Engineering undergraduate at BUET (L1T1). C/C++ problem solver (122+ LeetCode), beginner Arduino &amp; Proteus builder, and STEM academic mentor." />
+  <meta name="description" content="Electrical &amp; Electronic Engineering undergraduate at BUET (L1T1). C/C++ problem solver (122+ LeetCode), Arduino Uno OLED &amp; Proteus builder, and STEM academic mentor." />
 
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Anas Hossain Jaber — BUET EEE '25 | Interactive Portfolio &amp; CV" />
-  <meta property="og:description" content="BUET EEE Undergraduate · C/C++ &amp; Embedded Systems Learner · 122+ LeetCode Solved · Top 8 University Admission Merits · STEM Mentor." />
+  <meta property="og:title" content="Anas Hossain Jaber — BUET EEE '25 | Portfolio &amp; Interactive CV" />
+  <meta property="og:description" content="BUET EEE Undergraduate · C/C++ &amp; Embedded Systems Learner · 122+ LeetCode Solved · Arduino Uno OLED Build · Top 8 University Merits." />
   <meta property="og:url" content="https://ah-jaber.github.io/" />
   <meta property="og:image" content="https://ah-jaber.github.io/assets/og-preview.png" />
   <meta name="twitter:card" content="summary_large_image" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=7" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=9" />
 </head>
 <body data-page="home">
   <header id="siteHeader"></header>
 
-  <main class="container">
+  <main class="wrap">
     <!-- Hero -->
-    <section class="card hero-split" aria-label="Introduction">
+    <section class="hero-editorial rise" aria-label="Introduction">
       <div>
-        <div class="eyebrow-row">
-          <span class="badge accent" id="heroBadge">BUET EEE '25 · L1T1</span>
-          <span class="badge olive" id="heroLocation">Savar, Dhaka</span>
-          <span class="badge">Joined June/July 2026</span>
+        <div class="eyebrow">
+          <span class="signal-chip" aria-hidden="true">
+            <svg width="16" height="12" viewBox="0 0 16 12" fill="none">
+              <path d="M1 6H4L6 2L9 10L11 6H15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span id="heroBadge">BUET EEE '25 · L1T1</span>
         </div>
-        <h1 id="heroName">Anas Hossain Jaber</h1>
-        <p class="headline" id="heroHeadline"></p>
-        <p class="hero-bio" id="heroBio"></p>
-        <div class="hero-actions" id="heroActions"></div>
+
+        <h1 class="hero-display">
+          Anas Hossain<br /><em>Jaber.</em>
+        </h1>
+
+        <p class="hero-lead" id="heroLead"></p>
+
+        <!-- Interactive Mini SSD1306 OLED FX Simulator (from OLED.ino) -->
+        <div class="oled-widget" aria-label="Interactive OLED FX preview">
+          <div class="oled-top">
+            <span class="oled-title">Try my Arduino OLED FX engine</span>
+            <span class="oled-sub">128×64 I2C · PROGMEM</span>
+          </div>
+          <div id="oledScreen" class="oled-screen">
+            <div class="oled-pins"><span>GND</span><span>VCC</span><span>SCL</span><span>SDA</span></div>
+            <div class="oled-stage">
+              <div id="oledSpriteRow" class="oled-sprite-row"></div>
+              <div id="oledLyric" class="oled-lyric">The morning light is turning blue</div>
+            </div>
+            <div id="oledEq" class="oled-eq" aria-hidden="true"></div>
+          </div>
+          <div class="oled-controls" id="oledControls">
+            <button type="button" class="fx-btn active" data-fx="type">Type</button>
+            <button type="button" class="fx-btn" data-fx="bats">Bats</button>
+            <button type="button" class="fx-btn" data-fx="moon">Moon</button>
+            <button type="button" class="fx-btn" data-fx="glitch">Glitch</button>
+            <button type="button" class="fx-btn" data-fx="invert">Invert</button>
+          </div>
+        </div>
+
+        <div class="hero-cta-row">
+          <a class="cta-pill" href="./projects.html">Explore my projects →</a>
+          <a class="inline-link" href="./cv.html">View interactive CV</a>
+        </div>
       </div>
 
-      <div class="avatar-frame">
-        <img src="./assets/avatar-pro.jpg" alt="Anas Hossain Jaber studio portrait" />
-        <span class="status-pill"><span class="status-dot"></span>BUET EEE · L1T1</span>
+      <div class="polaroid-wrap">
+        <figure class="polaroid">
+          <img src="./assets/avatar-pro.jpg" alt="Anas Hossain Jaber at BUET emblem wall" />
+          <figcaption class="polaroid-caption" lang="bn">আনাস হোসাইন জাবের</figcaption>
+          <div class="polaroid-sub">Savar · BUET EEE '25</div>
+        </figure>
       </div>
     </section>
 
-    <!-- Three Spacious Focus Pillars -->
-    <section class="section">
+    <!-- Selected Work -->
+    <section class="section rise" style="animation-delay:60ms;">
       <div class="section-head">
-        <h2 class="section-title">Portfolio Areas</h2>
-        <span class="section-sub">Organized across dedicated pages for clarity</span>
+        <h2 class="section-h2">Selected projects</h2>
+        <a class="inline-link" href="./projects.html">All projects &amp; labs →</a>
       </div>
-      <div id="homePillars" class="grid-3"></div>
+      <div id="homeWorkGrid" class="work-grid"></div>
     </section>
 
-    <!-- Current Foundations & 6-12 Month Roadmap -->
-    <section class="section">
-      <div class="section-head">
-        <h2 class="section-title">Foundations &amp; Learning Roadmap</h2>
-        <span class="section-sub">What I work with today vs. next 6–12 months</span>
-      </div>
-      <div id="homeSkills" class="grid-2"></div>
-    </section>
+    <!-- Admission Journey Callout -->
+    <section id="homeJourney" class="journey-block rise" style="animation-delay:110ms;"></section>
+
+    <!-- Teaching & Mentorship Split -->
+    <section id="homeTeaching" class="section section-divider rise" style="animation-delay:150ms;"></section>
   </main>
 
   <footer id="siteFooter"></footer>
   <div id="cmdModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Command Palette"></div>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script defer src="./data.js?v=8"></script>
-  <script defer src="./app.js?v=8"></script>
+  <script defer src="./data.js?v=9"></script>
+  <script defer src="./app.js?v=9"></script>
 </body>
 </html>

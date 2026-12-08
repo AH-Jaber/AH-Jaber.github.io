@@ -6,49 +6,46 @@
   <title>Projects &amp; DSA — Anas Hossain Jaber</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=7" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=9" />
 </head>
 <body data-page="projects">
   <header id="siteHeader"></header>
 
-  <main class="container">
-    <div class="page-header">
+  <main class="wrap">
+    <div class="page-header rise">
       <div>
-        <div class="page-eyebrow">01 · Engineering &amp; Problem Solving</div>
-        <h1 class="page-title">Projects, LeetCode &amp; Proteus Labs</h1>
+        <div class="eyebrow">01 · Project Archive</div>
+        <h1 class="page-title">Projects, LeetCode &amp; Proteus Labs.</h1>
         <p class="page-desc">
-          A focused look at my C/C++ algorithmic practice (CSE 109/110 &amp; LeetCode) alongside beginner Arduino and Proteus ISIS hardware simulations.
+          C/C++ algorithmic practice from BUET CSE 109/110 &amp; LeetCode, an Arduino Uno OLED visualizer build, and beginner Proteus ISIS circuit simulations.
         </p>
       </div>
-      <div class="hero-actions">
-        <a class="action-chip highlight" href="https://github.com/AH-Jaber/LeetCode" target="_blank" rel="noopener noreferrer">GitHub LeetCode Repo ↗</a>
-        <a class="action-chip" href="https://leetcode.com/u/Jaber346/" target="_blank" rel="noopener noreferrer">LeetCode Profile ↗</a>
+      <div class="hero-cta-row">
+        <a class="cta-pill" href="https://github.com/AH-Jaber/LeetCode" target="_blank" rel="noopener noreferrer">GitHub LeetCode Repo ↗</a>
+        <a class="inline-link" href="https://leetcode.com/u/Jaber346/" target="_blank" rel="noopener noreferrer">LeetCode Profile ↗</a>
       </div>
     </div>
 
-    <!-- DSA & GitHub Telemetry -->
-    <section id="dsa" class="section">
+    <section class="section rise" style="animation-delay:60ms;">
       <div class="section-head">
-        <h2 class="section-title">DSA &amp; Consistency Telemetry</h2>
-        <span class="section-sub">Verified stats from LeetCode (@Jaber346) &amp; GitHub</span>
-      </div>
-      <div id="telemetryGrid" class="telemetry-grid"></div>
-    </section>
-
-    <!-- Featured Projects -->
-    <section class="section">
-      <div class="section-head">
-        <h2 class="section-title">Featured Projects</h2>
-        <span class="section-sub">DSA repository &amp; Arduino Uno hardware build</span>
+        <h2 class="section-h2">Featured builds</h2>
+        <span class="eyebrow">DSA &amp; Hardware</span>
       </div>
       <div id="featuredRepoContainer" class="grid-2"></div>
     </section>
 
-    <!-- Proteus & Embedded Labs -->
-    <section class="section">
+    <section id="dsa" class="section section-divider rise" style="animation-delay:100ms;">
       <div class="section-head">
-        <h2 class="section-title">Beginner Proteus ISIS &amp; Arduino Labs</h2>
+        <h2 class="section-h2">DSA &amp; consistency telemetry</h2>
+        <span class="eyebrow">@Jaber346 · @AH-Jaber</span>
+      </div>
+      <div id="telemetryGrid" class="telemetry-grid"></div>
+    </section>
+
+    <section class="section section-divider rise" style="animation-delay:140ms;">
+      <div class="section-head">
+        <h2 class="section-h2">Beginner Proteus ISIS labs</h2>
         <div class="filter-row" id="projectFilters">
           <button class="filter-btn active" data-filter="all">All Labs (5)</button>
           <button class="filter-btn" data-filter="sensor">Sensors &amp; I/O (3)</button>
@@ -63,7 +60,7 @@
   <div id="cmdModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Command Palette"></div>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script defer src="./data.js?v=8"></script>
-  <script defer src="./app.js?v=8"></script>
+  <script defer src="./data.js?v=9"></script>
+  <script defer src="./app.js?v=9"></script>
 </body>
 </html>
